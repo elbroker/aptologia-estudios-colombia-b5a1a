@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (1012 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (1013 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/
 
@@ -487,6 +487,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Bucaramanga (Colombia) vs Quilmes (Argentina): Bucaramanga (Colombia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-quilmes-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-quilmes-ar> |
 | [Venta en Bucaramanga (Colombia) vs Quilpué (Chile): Bucaramanga (Colombia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-quilpue-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-quilpue-cl> |
 | [Venta en Bucaramanga (Colombia) vs Rancagua (Chile): Bucaramanga (Colombia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-rancagua-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-rancagua-cl> |
+| [Venta en Bucaramanga (Colombia) vs Rennes (Francia): Rennes (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-rennes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-rennes-fr> |
 | [Venta en Bucaramanga (Colombia) vs Riacho Fundo (Brasil): Bucaramanga (Colombia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-riacho-fundo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-riacho-fundo-br> |
 | [Venta en Bucaramanga (Colombia) vs Richmond (Canadá): Richmond (Canadá) es 5,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-richmond-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-richmond-ca> |
 | [Venta en Bucaramanga (Colombia) vs Rio de Janeiro (Brasil): Rio de Janeiro (Brasil) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-rio-de-janeiro-br.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-rio-de-janeiro-br> |
