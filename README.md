@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (1106 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (1107 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/
 
@@ -62,6 +62,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Barranquilla (Colombia) vs Iquique (Chile): Iquique (Chile) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-barranquilla-co-vs-iquique-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-iquique-cl> |
 | [Venta en Barranquilla (Colombia) vs Itajaí (Brasil): Itajaí (Brasil) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-barranquilla-co-vs-itajai-br.html) | <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-itajai-br> |
 | [Venta en Barranquilla (Colombia) vs Itapema (Brasil): Itapema (Brasil) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-barranquilla-co-vs-itapema-br.html) | <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-itapema-br> |
+| [Venta en Barranquilla (Colombia) vs Jaraguá do Sul (Brasil): Barranquilla (Colombia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-barranquilla-co-vs-jaragua-do-sul-br.html) | <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-jaragua-do-sul-br> |
 | [Venta en Barranquilla (Colombia) vs La Calera (Argentina): La Calera (Argentina) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-barranquilla-co-vs-la-calera-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-la-calera-ar> |
 | [Venta en Barranquilla (Colombia) vs La Matanza (Argentina): Barranquilla (Colombia) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-barranquilla-co-vs-la-matanza-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-la-matanza-ar> |
 | [Venta en Barranquilla (Colombia) vs La Rochelle (Francia): La Rochelle (Francia) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-barranquilla-co-vs-la-rochelle-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-la-rochelle-fr> |
