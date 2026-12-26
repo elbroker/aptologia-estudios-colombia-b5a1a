@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (1011 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (1012 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/
 
@@ -522,6 +522,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Bucaramanga (Colombia) vs Sète (Francia): Sète (Francia) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-sete-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-sete-fr> |
 | [Venta en Bucaramanga (Colombia) vs Talca (Chile): Talca (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-talca-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-talca-cl> |
 | [Venta en Bucaramanga (Colombia) vs Tigre (Argentina): Tigre (Argentina) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-tigre-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-tigre-ar> |
+| [Venta en Bucaramanga (Colombia) vs Tlajomulco de Zúñiga (México): Tlajomulco de Zúñiga (México) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-tlajomulco-de-zuniga-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-tlajomulco-de-zuniga-mx> |
 | [Venta en Bucaramanga (Colombia) vs Tomar (Portugal): Tomar (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-tomar-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-tomar-pt> |
 | [Venta en Bucaramanga (Colombia) vs Tomelloso (España): Tomelloso (España) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-tomelloso-es.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-tomelloso-es> |
 | [Venta en Bucaramanga (Colombia) vs Toulouse (Francia): Toulouse (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-b5a1a/comparar-venta-bucaramanga-co-vs-toulouse-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-toulouse-fr> |
